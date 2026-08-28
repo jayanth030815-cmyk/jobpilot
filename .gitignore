@@ -1,0 +1,18 @@
+# Secrets & Environment variables
+.env
+*.env
+
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Run logs & traces
+data/traces/
+*.log
+
+# Testing & coverage
+.pytest_cache/
+.coverage
